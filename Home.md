@@ -22,6 +22,8 @@ Welcome to the lua-iis-module wiki!
 
 ### iis.resp
 
+* iis.resp.clear
+* iis.resp.clear_headers
 * iis.resp.get_headers
 * iis.resp.get_status
 * iis.resp.set_header
