@@ -5,9 +5,11 @@ Welcome to the lua-iis-module wiki!
 ### iis
 
 * iis.debug
+* iis.exec
 * iis.exit
 * iis.flush
 * iis.headers_sent
+* iis.map_path
 * iis.print
 * iis.redirect
 
@@ -15,6 +17,8 @@ Welcome to the lua-iis-module wiki!
 
 * iis.req.get_headers
 * iis.req.get_method
+* iis.req.get_url
+* iis.req.get_url_args
 * iis.req.http_version
 * iis.req.set_header
 * iis.req.set_method
