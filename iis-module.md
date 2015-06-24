@@ -49,7 +49,7 @@ iis.debug(physicalPath)
 ### iis.print
 
 ```lua
--- return response body
+-- write to response body
 iis.print("hello, world")
 ```
 
