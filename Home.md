@@ -33,3 +33,8 @@ Welcome to the lua-iis-module wiki!
 * iis.resp.get_status
 * iis.resp.set_header
 * iis.resp.set_status
+
+### iis.srv
+
+* iis.srv.get_variable
+* iis.srv.set_variable
