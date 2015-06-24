@@ -17,6 +17,7 @@ Welcome to the lua-iis-module wiki!
 
 * iis.req.get_headers
 * iis.req.get_method
+* iis.req.get_remote_addr
 * iis.req.get_url
 * iis.req.get_url_args
 * iis.req.http_version
