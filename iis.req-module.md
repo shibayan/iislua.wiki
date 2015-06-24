@@ -39,12 +39,6 @@ iis.print("HTTP/"..iis.req.http_version())
 
 ### iis.req.set_header
 
-```lua
--- manual redirect
-iis.req.set_header("Location", "http://buchizo.wordpress.com/")
-iis.exit(302)
-```
-
 ### iis.req.set_method
 
 ### iis.req.set_url
