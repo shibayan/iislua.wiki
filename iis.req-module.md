@@ -18,6 +18,13 @@ end
 iis.print(iis.req.get_method())
 ```
 
+### iis.req.get_remote_addr
+
+```lua
+-- ex. 127.0.0.1
+iis.print(iis.req.get_remote_addr())
+```
+
 ### iis.req.get_url
 
 ```lua
