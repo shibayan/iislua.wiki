@@ -12,6 +12,7 @@ Welcome to the lua-iis-module wiki!
 * iis.map_path
 * iis.print
 * iis.redirect
+* iis.say
 
 ### iis.req
 
