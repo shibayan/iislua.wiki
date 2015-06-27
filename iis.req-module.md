@@ -41,6 +41,7 @@ not implemented.
 ### iis.req.http_version
 
 ```lua
+-- ex. HTTP/1.1
 iis.print("HTTP/"..iis.req.http_version())
 ```
 
