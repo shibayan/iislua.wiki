@@ -12,6 +12,7 @@ iis.debug("debug message")
 ### iis.exec
 
 ```lua
+-- execute another page
 if iis.req.get_url() == "/" then
    iis.exec("/another_page")
 end
@@ -42,6 +43,7 @@ end
 ### iis.map_path
 
 ```lua
+-- map to physical path
 physicalPath = iis.map_path("/")
 iis.debug(physicalPath)
 ```
