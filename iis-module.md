@@ -65,7 +65,7 @@ iis.redirect("http://buchizo.wordpress.com/", 301)
 
 ### iis.say
 
-```
+```lua
 -- end with newline
 iis.say("hello, world")
 iis.say("newline")
