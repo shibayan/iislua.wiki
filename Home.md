@@ -39,3 +39,8 @@ Welcome to the lua-iis-module wiki!
 
 * iis.srv.get_variable
 * iis.srv.set_variable
+
+### iis.user
+
+* iis.user.get_name
+* iis.user.get_type
