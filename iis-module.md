@@ -62,3 +62,11 @@ iis.redirect("http://buchizo.wordpress.com/")
 -- 301 redirect
 iis.redirect("http://buchizo.wordpress.com/", 301)
 ```
+
+### iis.say
+
+```
+-- end with newline
+iis.say("hello, world")
+iis.say("newline")
+```
