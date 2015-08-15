@@ -12,6 +12,10 @@
 </configuration>
 ```
 
+## Reference
+
 ### enableCodeCache
 
 caching a lua code chunk. use for development.
+
+### beginRequest#scriptPath
