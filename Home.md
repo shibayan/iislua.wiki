@@ -1,4 +1,4 @@
-Welcome to the lua-iis-module wiki!
+Welcome to the iislua wiki!
 
 ## Getting Start
 
