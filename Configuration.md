@@ -12,6 +12,6 @@
 </configuration>
 ```
 
-## enableCodeCache
+### enableCodeCache
 
 caching a lua code chunk. use for development.
