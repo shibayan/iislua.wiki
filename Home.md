@@ -2,7 +2,7 @@ Welcome to the iislua wiki!
 
 ## Getting Start
 
-- [Install](https://github.com/shibayan/lua-iis-module/releases)
+- [Download](https://github.com/shibayan/lua-iis-module/releases)
 - [Configuration](https://github.com/shibayan/lua-iis-module/wiki/Configuration)
 
 ## Reference
